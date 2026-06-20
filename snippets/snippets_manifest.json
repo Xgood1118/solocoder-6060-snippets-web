@@ -1,0 +1,3105 @@
+{
+  "snippets": [
+    {
+      "id": "analytics_ecommerce_items",
+      "sourceFile": "analytics-next/ecommerce.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "analytics_ecommerce_view_item_list",
+      "sourceFile": "analytics-next/ecommerce.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_ecommerce_select_item",
+      "sourceFile": "analytics-next/ecommerce.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_ecommerce_view_item_details",
+      "sourceFile": "analytics-next/ecommerce.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_ecommerce_add_cart",
+      "sourceFile": "analytics-next/ecommerce.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_ecommerce_view_cart",
+      "sourceFile": "analytics-next/ecommerce.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_ecommerce_remove_cart",
+      "sourceFile": "analytics-next/ecommerce.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_ecommerce_checkout",
+      "sourceFile": "analytics-next/ecommerce.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_ecommerce_shipping_info",
+      "sourceFile": "analytics-next/ecommerce.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_ecommerce_payment_info",
+      "sourceFile": "analytics-next/ecommerce.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_ecommerce_purchase",
+      "sourceFile": "analytics-next/ecommerce.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_ecommerce_refund",
+      "sourceFile": "analytics-next/ecommerce.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_ecommerce_promotions",
+      "sourceFile": "analytics-next/ecommerce.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_initialize",
+      "sourceFile": "analytics-next/index.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_log_event",
+      "sourceFile": "analytics-next/index.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_log_event_params",
+      "sourceFile": "analytics-next/index.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_log_event_custom_params",
+      "sourceFile": "analytics-next/index.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_set_user_properties",
+      "sourceFile": "analytics-next/index.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "analytics_record_screen_view",
+      "sourceFile": "analytics-next/index.js",
+      "product": "analytics",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/analytics"
+      ]
+    },
+    {
+      "id": "appcheck_initialize",
+      "sourceFile": "appcheck-next/index.js",
+      "product": "appcheck",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/app-check"
+      ]
+    },
+    {
+      "id": "appcheck_custom_provider",
+      "sourceFile": "appcheck-next/index.js",
+      "product": "appcheck",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app-check"
+      ]
+    },
+    {
+      "id": "appcheck_initialize_custom_provider",
+      "sourceFile": "appcheck-next/index.js",
+      "product": "appcheck",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/app-check"
+      ]
+    },
+    {
+      "id": "appcheck_nonfirebase",
+      "sourceFile": "appcheck-next/index.js",
+      "product": "appcheck",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app-check"
+      ]
+    },
+    {
+      "id": "auth_anon_sign_in",
+      "sourceFile": "auth-next/anonymous.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_apple_provider_create",
+      "sourceFile": "auth-next/apple.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_apple_provider_scopes",
+      "sourceFile": "auth-next/apple.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_apple_provider_params",
+      "sourceFile": "auth-next/apple.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_apple_signin_popup",
+      "sourceFile": "auth-next/apple.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_apple_signin_redirect",
+      "sourceFile": "auth-next/apple.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_apple_signin_redirect_result",
+      "sourceFile": "auth-next/apple.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_apple_reauthenticate_popup",
+      "sourceFile": "auth-next/apple.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_apple_link_facebook",
+      "sourceFile": "auth-next/apple.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_apple_nonce_node",
+      "sourceFile": "auth-next/apple.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_apple_signin_nonce",
+      "sourceFile": "auth-next/apple.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_set_persistence_session",
+      "sourceFile": "auth-next/auth-state-persistence.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_set_persistence_none",
+      "sourceFile": "auth-next/auth-state-persistence.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_create_google_provider",
+      "sourceFile": "auth-next/cordova.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth/cordova"
+      ]
+    },
+    {
+      "id": "auth_cordova_sign_in_redirect",
+      "sourceFile": "auth-next/cordova.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth/cordova"
+      ]
+    },
+    {
+      "id": "auth_cordova_redirect_result",
+      "sourceFile": "auth-next/cordova.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth/cordova"
+      ]
+    },
+    {
+      "id": "auth_get_auth_equivalent",
+      "sourceFile": "auth-next/custom-dependencies.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_only_browser_local",
+      "sourceFile": "auth-next/custom-dependencies.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_only_indexed_db",
+      "sourceFile": "auth-next/custom-dependencies.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_sign_in_redirect_manual_deps",
+      "sourceFile": "auth-next/custom-dependencies.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_handle_mgmt_query_params",
+      "sourceFile": "auth-next/custom-email-handler.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_handle_reset_password",
+      "sourceFile": "auth-next/custom-email-handler.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_handle_recover_email",
+      "sourceFile": "auth-next/custom-email-handler.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_handle_verify_email",
+      "sourceFile": "auth-next/custom-email-handler.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_sign_in_custom",
+      "sourceFile": "auth-next/custom.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_email_link_actioncode_settings",
+      "sourceFile": "auth-next/email-link-auth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_email_link_send",
+      "sourceFile": "auth-next/email-link-auth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "email_link_complete",
+      "sourceFile": "auth-next/email-link-auth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_email_link_link",
+      "sourceFile": "auth-next/email-link-auth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_email_link_reauth",
+      "sourceFile": "auth-next/email-link-auth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "email_link_diferentiate",
+      "sourceFile": "auth-next/email-link-auth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_signin_password",
+      "sourceFile": "auth-next/email.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_signup_password",
+      "sourceFile": "auth-next/email.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_send_email_verification",
+      "sourceFile": "auth-next/email.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_send_password_reset",
+      "sourceFile": "auth-next/email.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ],
+      "share_to": [
+        "auth"
+      ]
+    },
+    {
+      "id": "auth_emulator_connect",
+      "sourceFile": "auth-next/emulator-suite.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_emulator_google_credential",
+      "sourceFile": "auth-next/emulator-suite.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_facebook_provider_create",
+      "sourceFile": "auth-next/facebook.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_facebook_provider_scopes",
+      "sourceFile": "auth-next/facebook.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_facebook_provider_params",
+      "sourceFile": "auth-next/facebook.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_facebook_signin_popup",
+      "sourceFile": "auth-next/facebook.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_facebook_signin_redirect_result",
+      "sourceFile": "auth-next/facebook.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_facebook_callback",
+      "sourceFile": "auth-next/facebook.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_facebook_checksameuser",
+      "sourceFile": "auth-next/facebook.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_facebook_signin_credential",
+      "sourceFile": "auth-next/facebook.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_facebook_provider_credential",
+      "sourceFile": "auth-next/facebook.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_github_provider_create",
+      "sourceFile": "auth-next/github.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_github_provider_scopes",
+      "sourceFile": "auth-next/github.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_github_provider_params",
+      "sourceFile": "auth-next/github.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_github_provider_credential",
+      "sourceFile": "auth-next/github.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_github_signin_popup",
+      "sourceFile": "auth-next/github.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_github_signin_redirect_result",
+      "sourceFile": "auth-next/github.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_google_provider_create",
+      "sourceFile": "auth-next/google-signin.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_google_provider_scopes",
+      "sourceFile": "auth-next/google-signin.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_google_provider_params",
+      "sourceFile": "auth-next/google-signin.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_google_signin_popup",
+      "sourceFile": "auth-next/google-signin.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_google_signin_redirect_result",
+      "sourceFile": "auth-next/google-signin.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_google_build_signin",
+      "sourceFile": "auth-next/google-signin.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_google_callback",
+      "sourceFile": "auth-next/google-signin.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_google_signin_credential",
+      "sourceFile": "auth-next/google-signin.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_google_checksameuser",
+      "sourceFile": "auth-next/google-signin.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_google_provider_credential",
+      "sourceFile": "auth-next/google-signin.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_make_google_credential",
+      "sourceFile": "auth-next/index.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_make_facebook_credential",
+      "sourceFile": "auth-next/index.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_make_email_credential",
+      "sourceFile": "auth-next/index.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ],
+      "share_to": [
+        "auth"
+      ]
+    },
+    {
+      "id": "auth_sign_out",
+      "sourceFile": "auth-next/index.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_state_listener",
+      "sourceFile": "auth-next/index.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_current_user",
+      "sourceFile": "auth-next/index.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_set_language_code",
+      "sourceFile": "auth-next/index.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_signin_credential",
+      "sourceFile": "auth-next/index.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_signin_redirect",
+      "sourceFile": "auth-next/index.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_init_custom_domain",
+      "sourceFile": "auth-next/index.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app"
+      ]
+    },
+    {
+      "id": "auth_get_providers",
+      "sourceFile": "auth-next/link-multiple-accounts.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_simple_link",
+      "sourceFile": "auth-next/link-multiple-accounts.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_anonymous_link",
+      "sourceFile": "auth-next/link-multiple-accounts.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_link_with_popup",
+      "sourceFile": "auth-next/link-multiple-accounts.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_link_with_redirect",
+      "sourceFile": "auth-next/link-multiple-accounts.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_get_redirect_result",
+      "sourceFile": "auth-next/link-multiple-accounts.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_merge_accounts",
+      "sourceFile": "auth-next/link-multiple-accounts.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_unlink_provider",
+      "sourceFile": "auth-next/link-multiple-accounts.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "account_exists_popup",
+      "sourceFile": "auth-next/link-multiple-accounts.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_get_user_profile",
+      "sourceFile": "auth-next/manage.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_get_user_profile_provider",
+      "sourceFile": "auth-next/manage.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_update_user_profile",
+      "sourceFile": "auth-next/manage.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_update_user_email",
+      "sourceFile": "auth-next/manage.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "send_email_verification",
+      "sourceFile": "auth-next/manage.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_update_password",
+      "sourceFile": "auth-next/manage.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_delete_user",
+      "sourceFile": "auth-next/manage.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_reauth_with_credential",
+      "sourceFile": "auth-next/manage.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_msft_create_provider",
+      "sourceFile": "auth-next/microsoft-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_msft_provider_scopes",
+      "sourceFile": "auth-next/microsoft-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_msft_provider_params",
+      "sourceFile": "auth-next/microsoft-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_msft_provider_params_tenant",
+      "sourceFile": "auth-next/microsoft-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_msft_signin_popup",
+      "sourceFile": "auth-next/microsoft-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_msft_signin_redirect",
+      "sourceFile": "auth-next/microsoft-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_msft_signin_redirect_result",
+      "sourceFile": "auth-next/microsoft-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_msft_link_popup",
+      "sourceFile": "auth-next/microsoft-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_msft_reauth_popup",
+      "sourceFile": "auth-next/microsoft-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "multitenant_set_tenant",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "multitenant_switch_tenant",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "multitenant_switch_tenant_multiinstance",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "multitenant_signin_password_demo",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "multitenant_signup_password",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "multitenant_signin_password",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "multitenant_signin_saml_popup",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "multitenant_signin_saml_redirect",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "multitenant_send_emaillink",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "multitenant_signin_emaillink",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "multitenant_create_custom_token",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "multitenant_signin_custom_token",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "multitenant_account_linking",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "multitenant_account_exists_popup",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "multitenant_account_exists_redirect",
+      "sourceFile": "auth-next/multi-tenancy.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_oidc_provider_create",
+      "sourceFile": "auth-next/oidc.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_oidc_signin_popup",
+      "sourceFile": "auth-next/oidc.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_oidc_signin_redirect",
+      "sourceFile": "auth-next/oidc.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_oidc_signin_redirect_result",
+      "sourceFile": "auth-next/oidc.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_oidc_direct_sign_in",
+      "sourceFile": "auth-next/oidc.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_phone_recaptcha_verifier_invisible",
+      "sourceFile": "auth-next/phone-auth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_phone_recaptcha_verifier_visible",
+      "sourceFile": "auth-next/phone-auth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_phone_recaptcha_verifier_simple",
+      "sourceFile": "auth-next/phone-auth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_phone_recaptcha_render",
+      "sourceFile": "auth-next/phone-auth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_phone_signin",
+      "sourceFile": "auth-next/phone-auth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_phone_verify_code",
+      "sourceFile": "auth-next/phone-auth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_get_recaptcha_response",
+      "sourceFile": "auth-next/phone-auth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_saml_provider_create",
+      "sourceFile": "auth-next/saml.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_saml_signin_popup",
+      "sourceFile": "auth-next/saml.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_saml_signin_redirect",
+      "sourceFile": "auth-next/saml.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_saml_signin_redirect_result",
+      "sourceFile": "auth-next/saml.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_svc_get_idtoken",
+      "sourceFile": "auth-next/service-worker-sessions.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_svc_subscribe",
+      "sourceFile": "auth-next/service-worker-sessions.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_svc_intercept",
+      "sourceFile": "auth-next/service-worker-sessions.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_svc_listen_activate",
+      "sourceFile": "auth-next/service-worker-sessions.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_svc_register",
+      "sourceFile": "auth-next/service-worker-sessions.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_svc_sign_in_email",
+      "sourceFile": "auth-next/service-worker-sessions.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_twitter_provider_create",
+      "sourceFile": "auth-next/twitter.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_twitter_provider_params",
+      "sourceFile": "auth-next/twitter.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_twitter_signin_popup",
+      "sourceFile": "auth-next/twitter.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_twitter_signin_redirect_result",
+      "sourceFile": "auth-next/twitter.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_twitter_provider_credential",
+      "sourceFile": "auth-next/twitter.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_yahoo_provider_create",
+      "sourceFile": "auth-next/yahoo-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_yahoo_provider_scopes",
+      "sourceFile": "auth-next/yahoo-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_yahoo_provider_params",
+      "sourceFile": "auth-next/yahoo-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "auth_yahoo_signin_popup",
+      "sourceFile": "auth-next/yahoo-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_yahoo_signin_redirect",
+      "sourceFile": "auth-next/yahoo-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_yahoo_signin_redirect_result",
+      "sourceFile": "auth-next/yahoo-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_yahoo_link_popup",
+      "sourceFile": "auth-next/yahoo-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "auth_yahoo_reauth_popup",
+      "sourceFile": "auth-next/yahoo-oauth.js",
+      "product": "auth",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth"
+      ]
+    },
+    {
+      "id": "rtdb_emulator_connect",
+      "sourceFile": "database-next/emulator-suite.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_emulator_flush",
+      "sourceFile": "database-next/emulator-suite.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_get_reference",
+      "sourceFile": "database-next/index.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_social_push",
+      "sourceFile": "database-next/lists-of-data.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_social_listen_children",
+      "sourceFile": "database-next/lists-of-data.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_social_listen_value",
+      "sourceFile": "database-next/lists-of-data.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_social_most_starred",
+      "sourceFile": "database-next/lists-of-data.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth",
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_social_most_viewed",
+      "sourceFile": "database-next/lists-of-data.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_social_recent",
+      "sourceFile": "database-next/lists-of-data.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_ondisconnect_simple",
+      "sourceFile": "database-next/offline.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_ondisconnect_callback",
+      "sourceFile": "database-next/offline.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "rtdb_ondisconnect_cancel",
+      "sourceFile": "database-next/offline.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "rtdb_detect_connection_state",
+      "sourceFile": "database-next/offline.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_set_server_timestamp",
+      "sourceFile": "database-next/offline.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_estimate_clock_skew",
+      "sourceFile": "database-next/offline.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_sample_presence_app",
+      "sourceFile": "database-next/offline.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_write_new_user",
+      "sourceFile": "database-next/read-and-write.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_write_new_user_completion",
+      "sourceFile": "database-next/read-and-write.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_social_listen_star_count",
+      "sourceFile": "database-next/read-and-write.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_social_single_value_read",
+      "sourceFile": "database-next/read-and-write.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/auth",
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_social_write_fan_out",
+      "sourceFile": "database-next/read-and-write.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_social_completion_callback",
+      "sourceFile": "database-next/read-and-write.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_social_star_transaction",
+      "sourceFile": "database-next/read-and-write.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_social_star_increment",
+      "sourceFile": "database-next/read-and-write.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_read_once_get",
+      "sourceFile": "database-next/read-and-write.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "rtdb_multiple_instances",
+      "sourceFile": "database-next/sharding.js",
+      "product": "database",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/database"
+      ]
+    },
+    {
+      "id": "firebase_options",
+      "sourceFile": "firebaseapp-next/firebaseapp.js",
+      "product": "firebaseapp",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app"
+      ]
+    },
+    {
+      "id": "firebase_secondary",
+      "sourceFile": "firebaseapp-next/firebaseapp.js",
+      "product": "firebaseapp",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "app_default_init_options",
+      "sourceFile": "firebaseapp-next/firebaseapp.js",
+      "product": "firebaseapp",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/firestore",
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "app_multi_project_init_options",
+      "sourceFile": "firebaseapp-next/firebaseapp.js",
+      "product": "firebaseapp",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/firestore",
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "fs_emulator_connect",
+      "sourceFile": "firestore-next/emulator-suite.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "city_custom_object",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "fs_setup_cache",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "initialize_persistence",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "disable_network",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "enable_network",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "use_from_cache",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "add_ada_lovelace",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "get_all_users",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "add_alan_turing",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "listen_for_users",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "doc_reference",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "collection_reference",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "doc_reference_alternative",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "subcollection_reference",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "set_document",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "set_custom_object",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "get_custom_object",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "write_batch",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "data_types",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "set_with_merge",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "update_document_nested",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "delete_collection",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "example_data",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "cities_document_set",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "add_document",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "new_document",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "update_document",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "update_document_array",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "update_document_increment",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "delete_document",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "transaction",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "transaction_promise",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "get_document",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "get_document_options",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "listen_document",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "listen_document_local",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "listen_with_metadata",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "get_multiple",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "get_multiple_all",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "firestore_query_subcollection",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "listen_multiple",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "listen_diffs",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "detach_listener",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "handle_listen_errors",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "update_with_server_timestamp",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "server_timestamp_resolution_options",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "update_delete_field",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "simple_queries",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "simple_queries_again",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "example_filters",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "simple_query_not_equal",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "array_contains_filter",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "array_contains_any_filter",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "in_filter",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "not_in_filter",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "in_filter_with_array",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "chain_filters",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "valid_range_filters",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "invalid_range_filters",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "order_and_limit",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "order_and_limit_desc",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "order_multiple",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "filter_and_order",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "valid_filter_and_order",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "invalid_filter_and_order",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "order_and_start",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "order_and_end",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "start_doc",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "start_multiple_orderby",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "paginate",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "or_query",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "one_disjunction",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "two_disjunctions",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "four_disjunctions",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "four_disjunctions_compact",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "fs_collection_group_query_data_setup",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "fs_collection_group_query",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "count_aggregate_collection",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "count_aggregate_query",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "add_rating_transaction",
+      "sourceFile": "firestore-next/test.firestore.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "sample_doc",
+      "sourceFile": "firestore-next/test.solution-aggregation.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "get_collection_ratings",
+      "sourceFile": "firestore-next/test.solution-aggregation.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "post_with_array",
+      "sourceFile": "firestore-next/test.solution-arrays.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "post_with_map",
+      "sourceFile": "firestore-next/test.solution-arrays.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "post_with_map_advanced",
+      "sourceFile": "firestore-next/test.solution-arrays.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "query_in_category",
+      "sourceFile": "firestore-next/test.solution-arrays.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "query_in_category_timestamp_invalid",
+      "sourceFile": "firestore-next/test.solution-arrays.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "query_in_category_timestamp",
+      "sourceFile": "firestore-next/test.solution-arrays.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "fs_bundle_load",
+      "sourceFile": "firestore-next/test.solution-bundles.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "create_counter",
+      "sourceFile": "firestore-next/test.solution-counters.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "increment_counter",
+      "sourceFile": "firestore-next/test.solution-counters.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "get_count",
+      "sourceFile": "firestore-next/test.solution-counters.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "fs_geo_add_hash",
+      "sourceFile": "firestore-next/test.solution-geoqueries.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "fs_geo_query_hashes",
+      "sourceFile": "firestore-next/test.solution-geoqueries.js",
+      "product": "firestore",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/firestore"
+      ]
+    },
+    {
+      "id": "fb_functions_initialize",
+      "sourceFile": "functions-next/callable.js",
+      "product": "functions",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/functions"
+      ]
+    },
+    {
+      "id": "fb_functions_call_add_message",
+      "sourceFile": "functions-next/callable.js",
+      "product": "functions",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/functions"
+      ]
+    },
+    {
+      "id": "fb_functions_call_add_message_error",
+      "sourceFile": "functions-next/callable.js",
+      "product": "functions",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/functions"
+      ]
+    },
+    {
+      "id": "fb_functions_emulator_connect",
+      "sourceFile": "functions-next/emulator-suite.js",
+      "product": "functions",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/functions"
+      ]
+    },
+    {
+      "id": "fb_functions_callable_call",
+      "sourceFile": "functions-next/emulator-suite.js",
+      "product": "functions",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/functions"
+      ]
+    },
+    {
+      "id": "messaging_get_messaging_object",
+      "sourceFile": "messaging-next/index.js",
+      "product": "messaging",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/messaging"
+      ]
+    },
+    {
+      "id": "messaging_receive_message",
+      "sourceFile": "messaging-next/index.js",
+      "product": "messaging",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/messaging"
+      ]
+    },
+    {
+      "id": "messaging_get_token",
+      "sourceFile": "messaging-next/index.js",
+      "product": "messaging",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/messaging"
+      ]
+    },
+    {
+      "id": "messaging_register",
+      "sourceFile": "messaging-next/index.js",
+      "product": "messaging",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/messaging"
+      ]
+    },
+    {
+      "id": "messaging_request_permission",
+      "sourceFile": "messaging-next/index.js",
+      "product": "messaging",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "messaging_delete_token",
+      "sourceFile": "messaging-next/index.js",
+      "product": "messaging",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/messaging"
+      ]
+    },
+    {
+      "id": "messaging_init_in_sw",
+      "sourceFile": "messaging-next/service-worker.js",
+      "product": "messaging",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/messaging/sw"
+      ]
+    },
+    {
+      "id": "messaging_on_background_message",
+      "sourceFile": "messaging-next/service-worker.js",
+      "product": "messaging",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/messaging/sw"
+      ]
+    },
+    {
+      "id": "perf_import_app",
+      "sourceFile": "perf-next/index.js",
+      "product": "perf",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app"
+      ]
+    },
+    {
+      "id": "perf_import",
+      "sourceFile": "perf-next/index.js",
+      "product": "perf",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/performance"
+      ]
+    },
+    {
+      "id": "perf_initialize_app",
+      "sourceFile": "perf-next/index.js",
+      "product": "perf",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "perf_singleton",
+      "sourceFile": "perf-next/index.js",
+      "product": "perf",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "perf_get_instance",
+      "sourceFile": "perf-next/index.js",
+      "product": "perf",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/performance"
+      ]
+    },
+    {
+      "id": "perf_add_custom_trace",
+      "sourceFile": "perf-next/index.js",
+      "product": "perf",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/performance"
+      ]
+    },
+    {
+      "id": "perf_user_timing_marks",
+      "sourceFile": "perf-next/index.js",
+      "product": "perf",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "perf_add_custom_attributes",
+      "sourceFile": "perf-next/index.js",
+      "product": "perf",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/performance"
+      ]
+    },
+    {
+      "id": "perf_add_custom_metrics",
+      "sourceFile": "perf-next/index.js",
+      "product": "perf",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/performance"
+      ]
+    },
+    {
+      "id": "coming_soon",
+      "sourceFile": "placeholder.js",
+      "product": "",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "rc_get_instance",
+      "sourceFile": "remoteconfig-next/index.js",
+      "product": "remoteconfig",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/remote-config"
+      ]
+    },
+    {
+      "id": "rc_set_minimum_fetch_time",
+      "sourceFile": "remoteconfig-next/index.js",
+      "product": "remoteconfig",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "rc_set_default_values",
+      "sourceFile": "remoteconfig-next/index.js",
+      "product": "remoteconfig",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "rc_get_values",
+      "sourceFile": "remoteconfig-next/index.js",
+      "product": "remoteconfig",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/remote-config"
+      ]
+    },
+    {
+      "id": "rc_fetch_config_callback",
+      "sourceFile": "remoteconfig-next/index.js",
+      "product": "remoteconfig",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/remote-config"
+      ]
+    },
+    {
+      "id": "storage_create_ref",
+      "sourceFile": "storage-next/create-reference.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_create_ref_child",
+      "sourceFile": "storage-next/create-reference.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_navigate_ref",
+      "sourceFile": "storage-next/create-reference.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_navigate_ref_chain",
+      "sourceFile": "storage-next/create-reference.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_ref_properties",
+      "sourceFile": "storage-next/create-reference.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_ref_full_example",
+      "sourceFile": "storage-next/create-reference.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_delete_file",
+      "sourceFile": "storage-next/delete-files.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_download_create_ref",
+      "sourceFile": "storage-next/download-files.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_download_via_url",
+      "sourceFile": "storage-next/download-files.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_download_full_example",
+      "sourceFile": "storage-next/download-files.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_emulator_connect",
+      "sourceFile": "storage-next/emulator-suite.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_get_metadata",
+      "sourceFile": "storage-next/file-metadata.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_update_metadata",
+      "sourceFile": "storage-next/file-metadata.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_delete_metadata",
+      "sourceFile": "storage-next/file-metadata.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_custom_metadata",
+      "sourceFile": "storage-next/file-metadata.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": []
+    },
+    {
+      "id": "storage_initialize",
+      "sourceFile": "storage-next/index.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_multiple_buckets",
+      "sourceFile": "storage-next/index.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/app",
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_custom_app",
+      "sourceFile": "storage-next/index.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_on_complete",
+      "sourceFile": "storage-next/index.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_list_all",
+      "sourceFile": "storage-next/list-files.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_list_paginate",
+      "sourceFile": "storage-next/list-files.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_upload_ref",
+      "sourceFile": "storage-next/upload-files.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_upload_blob",
+      "sourceFile": "storage-next/upload-files.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_upload_bytes",
+      "sourceFile": "storage-next/upload-files.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_upload_string",
+      "sourceFile": "storage-next/upload-files.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_upload_metadata",
+      "sourceFile": "storage-next/upload-files.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_manage_uploads",
+      "sourceFile": "storage-next/upload-files.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_monitor_upload",
+      "sourceFile": "storage-next/upload-files.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    },
+    {
+      "id": "storage_upload_handle_error",
+      "sourceFile": "storage-next/upload-files.js",
+      "product": "storage",
+      "suffix": "_modular",
+      "deps": [
+        "firebase/storage"
+      ]
+    }
+  ],
+  "experimental_snippets": [],
+  "rename_mappings": []
+}
