@@ -2,7 +2,7 @@
   "name": "remoteconfig-next",
   "version": "1.0.0",
   "scripts": {
-    "compile": "cp ../tsconfig.json.template ./tsconfig.json && tsc"
+    "compile": "node -e \"require('fs').copyFileSync('../tsconfig.json.template','./tsconfig.json')\" && tsc"
   },
   "license": "Apache-2.0",
   "dependencies": {

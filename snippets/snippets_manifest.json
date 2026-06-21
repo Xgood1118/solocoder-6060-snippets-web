@@ -2793,7 +2793,7 @@
     {
       "id": "coming_soon",
       "sourceFile": "placeholder.js",
-      "product": "",
+      "product": "app",
       "suffix": "_modular",
       "deps": []
     },

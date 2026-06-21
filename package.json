@@ -7,7 +7,7 @@
     "lint": "git ls-files | grep -v 'snippets/' | grep '.js$' | xargs npx eslint",
     "format": "npm run lint -- --fix",
     "bootstrap": "find . -type f -name package.json -not -path '*/node_modules/*' -exec bash -c 'cd $(dirname {}) && npm install' \\;",
-    "compile": "bash scripts/compile.sh"
+    "compile": "node --loader ts-node/esm scripts/compile.ts"
   },
   "license": "Apache-2.0",
   "devDependencies": {

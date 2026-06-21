@@ -15,7 +15,55 @@ const RE_REQUIRE = /const\s+\{(.+?)\}\s*=\s*require\((.+?)\)/;
 const RE_REF_DOCS = /https:\/\/firebase\.google\.com\/docs\/reference\/js\/(.*)/;
 
 const REF_DOCS_MAPPINGS: { [key: string]: string } = {
-  "v8/firebase.User" : "auth.user"
+  "v8/firebase.User": "auth.user",
+  "v8/firebase.auth.Auth": "auth.auth",
+  "v8/firebase.auth.GoogleAuthProvider": "auth.googleauthprovider",
+  "v8/firebase.auth.FacebookAuthProvider": "auth.facebookauthprovider",
+  "v8/firebase.auth.EmailAuthProvider": "auth.emailauthprovider",
+  "v8/firebase.auth.TwitterAuthProvider": "auth.twitterauthprovider",
+  "v8/firebase.auth.GithubAuthProvider": "auth.githubauthprovider",
+  "v8/firebase.auth.OAuthProvider": "auth.oauthprovider",
+  "v8/firebase.auth.SAMLAuthProvider": "auth.samlauthprovider",
+  "v8/firebase.auth.PhoneAuthProvider": "auth.phoneauthprovider",
+  "v8/firebase.auth.OAuthCredential": "auth.oauthcredential",
+  "v8/firebase.auth.PhoneMultiFactorGenerator": "auth.phonemultifactorgenerator",
+  "v8/firebase.auth.RecaptchaVerifier": "auth.recaptchaverifier",
+  "v8/firebase.auth.MultiFactorUser": "auth.multifactoruser",
+  "v8/firebase.app.App": "app.app",
+  "v8/firebase.database.Database": "database.database",
+  "v8/firebase.database.Reference": "database.reference",
+  "v8/firebase.database.Query": "database.query",
+  "v8/firebase.database.DataSnapshot": "database.datasnapshot",
+  "v8/firebase.database.ServerValue": "database.servervalue",
+  "v8/firebase.database.OnDisconnect": "database.ondisconnect",
+  "v8/firebase.firestore.Firestore": "firestore.firestore",
+  "v8/firebase.firestore.CollectionReference": "firestore.collectionreference",
+  "v8/firebase.firestore.DocumentReference": "firestore.documentreference",
+  "v8/firebase.firestore.DocumentSnapshot": "firestore.documentsnapshot",
+  "v8/firebase.firestore.Query": "firestore.query",
+  "v8/firebase.firestore.QuerySnapshot": "firestore.querysnapshot",
+  "v8/firebase.firestore.FieldValue": "firestore.fieldvalue",
+  "v8/firebase.firestore.Timestamp": "firestore.timestamp",
+  "v8/firebase.firestore.GeoPoint": "firestore.geopoint",
+  "v8/firebase.firestore.GetOptions": "firestore.getoptions",
+  "v8/firebase.firestore.SetOptions": "firestore.setoptions",
+  "v8/firebase.firestore.WriteBatch": "firestore.writebatch",
+  "v8/firebase.firestore.Transaction": "firestore.transaction",
+  "v8/firebase.firestore.FieldPath": "firestore.fieldpath",
+  "v8/firebase.functions.Functions": "functions.functions",
+  "v8/firebase.functions.HttpsCallableResult": "functions.httpscallableresult",
+  "v8/firebase.messaging.Messaging": "messaging.messaging",
+  "v8/firebase.storage.Storage": "storage.storage",
+  "v8/firebase.storage.Reference": "storage.reference",
+  "v8/firebase.storage.UploadTask": "storage.uploadtask",
+  "v8/firebase.storage.UploadTaskSnapshot": "storage.uploadtasksnapshot",
+  "v8/firebase.storage.TaskState": "storage.taskstate",
+  "v8/firebase.storage.TaskEvent": "storage.taskevent",
+  "v8/firebase.analytics.Analytics": "analytics.analytics",
+  "v8/firebase.remoteConfig.RemoteConfig": "remoteconfig.remoteconfig",
+  "v8/firebase.performance.Performance": "perf.performance",
+  "v8/firebase.appCheck.AppCheck": "appcheck.appcheck",
+  "v8/firebase.installations.Installations": "installations.installations",
 };
 
 const RE_NAMESPACE_IMPORT_DEFAULT = /import\s+(\w+)\s+from\s+['"]firebase\/([\w/]+)['"]/;
@@ -422,7 +470,11 @@ function extractProductFromPath(filePath: string): string {
     }
     return product;
   }
-  return "";
+  const fileName = parts[0].replace(".js", "");
+  const productHints: Record<string, string> = {
+    "placeholder": "app",
+  };
+  return productHints[fileName] || fileName;
 }
 
 function collectSnippets(filePath: string): SnippetsConfig {
